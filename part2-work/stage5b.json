@@ -1,0 +1,513 @@
+[
+ {
+  "name": "prop/dumpster_open",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_dumpster_open.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "prop/tent_b",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_tent_b.png",
+  "w": 64,
+  "h": 60,
+  "part": 2
+ },
+ {
+  "name": "prop/tent_c",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_tent_c.png",
+  "w": 64,
+  "h": 60,
+  "part": 2
+ },
+ {
+  "name": "prop/tree_street_bare",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_tree_street_bare.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "prop/bench_park",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_bench_park.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "building/sro_facade_unlit",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_sro_facade_unlit.png",
+  "w": 140,
+  "h": 170,
+  "part": 2
+ },
+ {
+  "name": "building/sro_facade_lit",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_sro_facade_lit.png",
+  "w": 140,
+  "h": 170,
+  "part": 2
+ },
+ {
+  "name": "building/warehouse_roller",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_warehouse_roller.png",
+  "w": 190,
+  "h": 100,
+  "part": 2
+ },
+ {
+  "name": "prop/park_tree_a",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_park_tree_a.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "prop/park_tree_b",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_park_tree_b.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "prop/park_tree_c",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_park_tree_c.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "prop/park_bush",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_park_bush.png",
+  "w": 64,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "prop/park_grass",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_park_grass.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "prop/park_path",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_park_path.png",
+  "w": 64,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "prop/park_picnic_table",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_park_picnic_table.png",
+  "w": 96,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "prop/planter_bollards",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_planter_bollards.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "prop/drain_grate",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_drain_grate.png",
+  "w": 64,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "prop/puddle_b",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_puddle_b.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "prop/puddle_c",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_puddle_c.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "tile/ashtray_alley",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/tile_ashtray_alley.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "tile/piss_alley",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/tile_piss_alley.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "wall/sprayable_marker",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/wall_sprayable_marker.png",
+  "w": 160,
+  "h": 160,
+  "part": 2
+ },
+ {
+  "name": "wall/brick_corner",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/wall_brick_corner.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "wall/brick_cap",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/wall_brick_cap.png",
+  "w": 64,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "graffiti/tag_skidz",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/graffiti_tag_skidz.png",
+  "w": 136,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "decal/chalk",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/decal_chalk.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "decal/arrow",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/decal_arrow.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "decal/stain",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/decal_stain.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "decal/crosswalk",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/decal_crosswalk.png",
+  "w": 128,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "critter/pigeon_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/critter_pigeon_0.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "critter/pigeon_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/critter_pigeon_1.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "critter/pigeon_0_flip",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/critter_pigeon_0_flip.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "critter/seagull_wingsup",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/critter_seagull_wingsup.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "critter/crow_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/critter_crow_1.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "critter/rat_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/critter_rat_1.png",
+  "w": 64,
+  "h": 60,
+  "part": 2
+ },
+ {
+  "name": "critter/cat_walking",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/critter_cat_walking.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "critter/dog_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/critter_dog_1.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/rain_drizzle",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_rain_drizzle.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/rain_storm",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_rain_storm.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/snow_fall",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_snow_fall.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/splash_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_splash_1.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/debris_paper",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_debris_paper.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/debris_leaves",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_debris_leaves.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/dawn_card",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_dawn_card.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/dusk_card",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_dusk_card.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/exhaust_puff",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_exhaust_puff.png",
+  "w": 64,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "fx/dumpster_smoke",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_dumpster_smoke.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/pickup_glow",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_pickup_glow.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/sparkle",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_sparkle.png",
+  "w": 32,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "fx/neon_arrow",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_neon_arrow.png",
+  "w": 48,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "fx/splatter_b",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_splatter_b.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/splatter_c",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_splatter_c.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/splatter_d",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_splatter_d.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/sweat_drops",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_sweat_drops.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ui/minimap_frame",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_minimap_frame.png",
+  "w": 264,
+  "h": 172,
+  "part": 2
+ },
+ {
+  "name": "ui/dialogue_frame",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_dialogue_frame.png",
+  "w": 256,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "ui/portrait_plate",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_portrait_plate.png",
+  "w": 112,
+  "h": 112,
+  "part": 2
+ },
+ {
+  "name": "ui/btn_use",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_btn_use.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ui/btn_run",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_btn_run.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ui/btn_act",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_btn_act.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ui/btn_spray",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_btn_spray.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ui/spray_can_pink",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_spray_can_pink.png",
+  "w": 32,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "ui/spray_can_green",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_spray_can_green.png",
+  "w": 32,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "ui/spray_can_neon",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_spray_can_neon.png",
+  "w": 32,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "ui/spray_can_orange",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_spray_can_orange.png",
+  "w": 32,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "ui/spray_can_yellow",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_spray_can_yellow.png",
+  "w": 32,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "ui/menu_halftone",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_menu_halftone.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "ui/menu_tape",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_menu_tape.png",
+  "w": 96,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "ui/menu_sticker_star",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_menu_sticker_star.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "ui/save_dawn",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_save_dawn.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ui/reticle_spray",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_reticle_spray.png",
+  "w": 48,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "ui/reticle_interact",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ui_reticle_interact.png",
+  "w": 48,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "prop/warmage_cart",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_warmage_cart.png",
+  "w": 96,
+  "h": 64,
+  "part": 2
+ }
+]

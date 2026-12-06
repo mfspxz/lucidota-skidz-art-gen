@@ -1,0 +1,2781 @@
+[
+ {
+  "name": "people/neighbour_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/eileen_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_eileen_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/eileen_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_eileen_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/eileen_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_eileen_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/eileen_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_eileen_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/eileen_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_eileen_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/eileen_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_eileen_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/punk_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_punk_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/punk_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_punk_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/punk_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_punk_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/punk_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_punk_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/punk_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_punk_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/punk_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_punk_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/outreach_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_outreach_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/outreach_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_outreach_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/outreach_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_outreach_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/outreach_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_outreach_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/outreach_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_outreach_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/outreach_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_outreach_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/cop_street_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_cop_street_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/cop_street_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_cop_street_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/cop_street_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_cop_street_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/cop_street_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_cop_street_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/cop_street_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_cop_street_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/cop_street_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_cop_street_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/pigcop_legacy_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_pigcop_legacy_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/pigcop_legacy_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_pigcop_legacy_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/pigcop_legacy_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_pigcop_legacy_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/pigcop_legacy_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_pigcop_legacy_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/pigcop_legacy_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_pigcop_legacy_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/pigcop_legacy_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_pigcop_legacy_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/pigcop_legacy_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_pigcop_legacy_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/train_pig_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_train_pig_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/train_pig_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_train_pig_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/train_pig_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_train_pig_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/train_pig_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_train_pig_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/train_pig_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_train_pig_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/train_pig_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_train_pig_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/train_pig_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_train_pig_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/skypig_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_skypig_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/skypig_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_skypig_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/skypig_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_skypig_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/skypig_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_skypig_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/skypig_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_skypig_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/skypig_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_skypig_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/skypig_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_skypig_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/greenpig_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_greenpig_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/greenpig_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_greenpig_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/greenpig_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_greenpig_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/greenpig_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_greenpig_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/greenpig_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_greenpig_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/greenpig_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_greenpig_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/greenpig_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_greenpig_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/mallpig_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_mallpig_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/mallpig_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_mallpig_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/mallpig_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_mallpig_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/mallpig_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_mallpig_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/mallpig_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_mallpig_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/mallpig_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_mallpig_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/mallpig_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_mallpig_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/biipig_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_biipig_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/biipig_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_biipig_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/biipig_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_biipig_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/biipig_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_biipig_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/biipig_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_biipig_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/biipig_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_biipig_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/biipig_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_biipig_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/rcmpig_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_rcmpig_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/rcmpig_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_rcmpig_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/rcmpig_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_rcmpig_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/rcmpig_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_rcmpig_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/rcmpig_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_rcmpig_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/rcmpig_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_rcmpig_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/rcmpig_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_rcmpig_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/swatpig_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_swatpig_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/swatpig_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_swatpig_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/swatpig_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_swatpig_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/swatpig_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_swatpig_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/swatpig_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_swatpig_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/swatpig_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_swatpig_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/swatpig_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_swatpig_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/undercover_pig_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_undercover_pig_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/undercover_pig_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_undercover_pig_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/undercover_pig_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_undercover_pig_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/undercover_pig_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_undercover_pig_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/undercover_pig_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_undercover_pig_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/undercover_pig_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_undercover_pig_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/undercover_pig_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_undercover_pig_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/inbro_suit_pig_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_inbro_suit_pig_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/inbro_suit_pig_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_inbro_suit_pig_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/inbro_suit_pig_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_inbro_suit_pig_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/inbro_suit_pig_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_inbro_suit_pig_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/inbro_suit_pig_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_inbro_suit_pig_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/inbro_suit_pig_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_inbro_suit_pig_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/inbro_suit_pig_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_inbro_suit_pig_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_skid_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_skid_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_skid_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_skid_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_skid_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_skid_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_skid_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_skid_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_skid_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_skid_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_skid_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_skid_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_skid_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_skid_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_construction_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_construction_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_construction_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_construction_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_construction_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_construction_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_construction_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_construction_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_construction_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_construction_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_construction_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_construction_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_construction_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_construction_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_suit_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_suit_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_suit_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_suit_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_suit_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_suit_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_suit_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_suit_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_suit_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_suit_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_suit_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_suit_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_suit_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_suit_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_fan_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_fan_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_fan_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_fan_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_fan_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_fan_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_fan_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_fan_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_fan_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_fan_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_fan_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_fan_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_fan_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_fan_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_lizard_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_lizard_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_lizard_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_lizard_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_lizard_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_lizard_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_lizard_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_lizard_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_lizard_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_lizard_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_lizard_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_lizard_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_lizard_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_lizard_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_oldman_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_oldman_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_oldman_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_oldman_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_oldman_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_oldman_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_oldman_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_oldman_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_oldman_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_oldman_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_oldman_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_oldman_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "enemy/chauv_oldman_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/enemy_chauv_oldman_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/streetlife_blanket_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_streetlife_blanket_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/streetlife_blanket_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_streetlife_blanket_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/streetlife_blanket_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_streetlife_blanket_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/streetlife_blanket_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_streetlife_blanket_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/streetlife_blanket_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_streetlife_blanket_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/streetlife_blanket_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_streetlife_blanket_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/streetlife_blanket_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_streetlife_blanket_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/sro_resident_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_sro_resident_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/sro_resident_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_sro_resident_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/sro_resident_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_sro_resident_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/sro_resident_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_sro_resident_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/sro_resident_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_sro_resident_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/sro_resident_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_sro_resident_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/sro_resident_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_sro_resident_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_stall_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_stall_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_stall_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_stall_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_stall_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_stall_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_stall_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_stall_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_stall_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_stall_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_stall_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_stall_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_stall_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_stall_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_bike_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_bike_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_bike_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_bike_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_bike_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_bike_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_bike_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_bike_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_bike_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_bike_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_bike_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_bike_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_bike_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_bike_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/security_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_security_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/security_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_security_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/security_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_security_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/security_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_security_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/security_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_security_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/security_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_security_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/security_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_security_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/courier_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_courier_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/courier_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_courier_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/courier_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_courier_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/courier_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_courier_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/courier_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_courier_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/courier_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_courier_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/courier_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_courier_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/peer_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_peer_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/peer_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_peer_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/peer_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_peer_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/peer_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_peer_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/peer_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_peer_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/peer_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_peer_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/peer_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_peer_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_a_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_a_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_a_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_a_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_a_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_a_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_a_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_a_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_a_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_a_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_a_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_a_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_a_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_a_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_b_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_b_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_b_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_b_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_b_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_b_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_b_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_b_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_b_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_b_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_b_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_b_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/pedestrian_b_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_pedestrian_b_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_court_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_court_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_court_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_court_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_court_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_court_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_court_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_court_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_court_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_court_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_court_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_court_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_court_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_court_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/grandma_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_grandma_up_0.png",
+  "w": 68,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/grandma_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_grandma_up_1.png",
+  "w": 68,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/grandma_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_grandma_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/grandma_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_grandma_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/grandma_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_grandma_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/grandma_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_grandma_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/scully_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_scully_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/scully_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_scully_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/scully_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_scully_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/scully_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_scully_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/scully_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_scully_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/scully_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_scully_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/scully_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_scully_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_a_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_a_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_a_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_a_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_a_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_a_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_a_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_a_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_a_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_a_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_a_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_a_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_a_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_a_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_b_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_b_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_b_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_b_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_b_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_b_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_b_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_b_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_b_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_b_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_b_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_b_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_b_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_b_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_c_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_c_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_c_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_c_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_c_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_c_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_c_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_c_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_c_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_c_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_c_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_c_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/dealer_colours_c_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_dealer_colours_c_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/kid_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_kid_down_1.png",
+  "w": 48,
+  "h": 72,
+  "part": 2
+ },
+ {
+  "name": "people/kid_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_kid_up_0.png",
+  "w": 48,
+  "h": 72,
+  "part": 2
+ },
+ {
+  "name": "people/kid_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_kid_up_1.png",
+  "w": 48,
+  "h": 72,
+  "part": 2
+ },
+ {
+  "name": "people/kid_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_kid_left_0.png",
+  "w": 48,
+  "h": 72,
+  "part": 2
+ },
+ {
+  "name": "people/kid_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_kid_left_1.png",
+  "w": 48,
+  "h": 72,
+  "part": 2
+ },
+ {
+  "name": "people/kid_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_kid_right_0.png",
+  "w": 48,
+  "h": 72,
+  "part": 2
+ },
+ {
+  "name": "people/kid_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_kid_right_1.png",
+  "w": 48,
+  "h": 72,
+  "part": 2
+ },
+ {
+  "name": "people/bus_driver_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_bus_driver_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/bus_driver_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_bus_driver_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/bus_driver_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_bus_driver_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/bus_driver_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_bus_driver_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/bus_driver_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_bus_driver_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/bus_driver_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_bus_driver_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/bus_driver_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_bus_driver_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/musician_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_musician_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/musician_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_musician_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/musician_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_musician_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/musician_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_musician_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/musician_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_musician_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/musician_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_musician_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/musician_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_musician_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/paramedic_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_paramedic_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/paramedic_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_paramedic_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/paramedic_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_paramedic_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/paramedic_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_paramedic_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/paramedic_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_paramedic_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/paramedic_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_paramedic_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/paramedic_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_paramedic_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/construction_civil_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_construction_civil_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/construction_civil_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_construction_civil_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/construction_civil_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_construction_civil_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/construction_civil_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_construction_civil_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/construction_civil_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_construction_civil_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/construction_civil_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_construction_civil_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/construction_civil_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_construction_civil_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/chef_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_chef_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/chef_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_chef_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/chef_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_chef_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/chef_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_chef_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/chef_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_chef_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/chef_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_chef_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/chef_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_chef_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/janitor_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_janitor_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/janitor_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_janitor_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/janitor_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_janitor_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/janitor_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_janitor_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/janitor_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_janitor_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/janitor_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_janitor_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/janitor_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_janitor_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/tourist_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_tourist_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/tourist_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_tourist_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/tourist_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_tourist_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/tourist_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_tourist_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/tourist_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_tourist_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/tourist_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_tourist_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/tourist_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_tourist_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/shopper_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_shopper_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/shopper_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_shopper_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/shopper_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_shopper_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/shopper_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_shopper_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/shopper_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_shopper_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/shopper_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_shopper_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/shopper_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_shopper_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/rocker_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rocker_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/rocker_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rocker_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/rocker_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rocker_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/rocker_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rocker_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/rocker_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rocker_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/rocker_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rocker_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/rocker_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rocker_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/hobo_warmage_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_hobo_warmage_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/hobo_warmage_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_hobo_warmage_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/hobo_warmage_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_hobo_warmage_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/hobo_warmage_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_hobo_warmage_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/hobo_warmage_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_hobo_warmage_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/hobo_warmage_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_hobo_warmage_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/hobo_warmage_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_hobo_warmage_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/player_skid_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_player_skid_up_0.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/player_skid_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_player_skid_up_1.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/player_skid_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_player_skid_left_0.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/player_skid_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_player_skid_left_1.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/player_skid_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_player_skid_right_0.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/player_skid_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_player_skid_right_1.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/rival_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rival_down_1.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/rival_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rival_up_0.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/rival_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rival_up_1.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/rival_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rival_left_0.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/rival_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rival_left_1.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/rival_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rival_right_0.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/rival_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_rival_right_1.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_b_down_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_b_down_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_b_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_b_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_b_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_b_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_b_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_b_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_b_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_b_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_b_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_b_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_b_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_b_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_b_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_b_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_c_down_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_c_down_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_c_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_c_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_c_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_c_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_c_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_c_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_c_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_c_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_c_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_c_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_c_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_c_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_c_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_c_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_d_down_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_d_down_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_d_down_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_d_down_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_d_up_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_d_up_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_d_up_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_d_up_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_d_left_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_d_left_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_d_left_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_d_left_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_d_right_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_d_right_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/neighbour_d_right_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_neighbour_d_right_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/vendor_stall_seated",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_vendor_stall_seated.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/musician_seated",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_musician_seated.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/bus_driver_seated",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_bus_driver_seated.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/player_skid_seated",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_player_skid_seated.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/player_skid_riding",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_player_skid_riding.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/courier_riding",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_courier_riding.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/player_skid_sleeping",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_player_skid_sleeping.png",
+  "w": 96,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "people/ghost_down",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_ghost_down.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/ghost_up",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_ghost_up.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/ghost_left",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_ghost_left.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "people/ghost_right",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_ghost_right.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "portrait/neighbour",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_neighbour.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/dealer",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_dealer.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/punk",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_punk.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/outreach",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_outreach.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/vendor",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_vendor.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/security",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_security.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/sro_resident",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_sro_resident.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/musician",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_musician.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/paramedic",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_paramedic.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/cop_street",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_cop_street.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/train_pig",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_train_pig.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/skypig",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_skypig.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/mallpig",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_mallpig.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/biipig",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_biipig.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/rcmpig",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_rcmpig.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/swatpig",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_swatpig.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/undercover_pig",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_undercover_pig.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/inbro_suit_pig",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_inbro_suit_pig.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/chauv_suit",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_chauv_suit.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "portrait/hobo_warmage",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/portrait_hobo_warmage.png",
+  "w": 96,
+  "h": 96,
+  "part": 2
+ }
+]

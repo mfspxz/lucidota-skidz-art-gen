@@ -1,0 +1,534 @@
+[
+ {
+  "name": "weapon/crowbar_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_crowbar_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/crowbar_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_crowbar_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/crowbar_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_crowbar_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/lead_pipe_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_lead_pipe_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/lead_pipe_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_lead_pipe_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/lead_pipe_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_lead_pipe_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/bottle_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_bottle_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/bottle_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_bottle_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/bottle_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_bottle_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/bottle_broken_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_bottle_broken_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/bottle_broken_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_bottle_broken_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/bottle_broken_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_bottle_broken_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/brick_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_brick_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/brick_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_brick_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/brick_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_brick_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/two_by_four_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_two_by_four_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/two_by_four_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_two_by_four_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/two_by_four_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_two_by_four_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/knife_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_knife_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/knife_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_knife_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/knife_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_knife_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/shiv_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_shiv_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/shiv_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_shiv_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/shiv_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_shiv_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/hammer_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_hammer_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/hammer_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_hammer_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/hammer_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_hammer_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/wrench_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_wrench_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/wrench_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_wrench_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/wrench_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_wrench_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/ulock_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_ulock_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/ulock_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_ulock_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/ulock_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_ulock_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/chain_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_chain_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/chain_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_chain_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/chain_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_chain_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/umbrella_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_umbrella_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/umbrella_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_umbrella_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/umbrella_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_umbrella_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/crutch_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_crutch_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/crutch_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_crutch_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/crutch_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_crutch_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/cone_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_cone_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/cone_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_cone_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/cone_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_cone_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/molotov_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_molotov_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/molotov_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_molotov_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/molotov_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_molotov_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/baton_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_baton_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/baton_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_baton_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/baton_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_baton_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/taser_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_taser_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/taser_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_taser_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/taser_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_taser_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/pepper_spray_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_pepper_spray_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/pepper_spray_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_pepper_spray_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/pepper_spray_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_pepper_spray_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/handgun_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_handgun_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/handgun_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_handgun_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/handgun_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_handgun_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/fire_extinguisher_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_fire_extinguisher_ground.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/fire_extinguisher_held_std",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_fire_extinguisher_held_std.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/fire_extinguisher_held_player",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_fire_extinguisher_held_player.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/chain_held_std_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_chain_held_std_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/fists_swing_std_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_fists_swing_std_0.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/fists_swing_std_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_fists_swing_std_1.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "weapon/fists_swing_player_0",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_fists_swing_player_0.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/fists_swing_player_1",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_fists_swing_player_1.png",
+  "w": 96,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "weapon/skateboard",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_skateboard.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/spray_can",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_spray_can.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "weapon/molotov_thrown",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/weapon_molotov_thrown.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/molotov_flame",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_molotov_flame.png",
+  "w": 64,
+  "h": 40,
+  "part": 2
+ },
+ {
+  "name": "fx/taser_zap",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_taser_zap.png",
+  "w": 64,
+  "h": 36,
+  "part": 2
+ },
+ {
+  "name": "fx/pepper_cone",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_pepper_cone.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "fx/extinguisher_cloud",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/fx_extinguisher_cloud.png",
+  "w": 64,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "item/backpack_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/item_backpack_ground.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ }
+]

@@ -1,0 +1,996 @@
+[
+ {
+  "name": "vehicle/rustbucket_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_rustbucket_north.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/rustbucket_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_rustbucket_south.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/rustbucket_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_rustbucket_west.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/rustbucket_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_rustbucket_dented.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/rustbucket_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_rustbucket_smashed.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/sedan_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_sedan_north.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/sedan_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_sedan_south.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/sedan_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_sedan_west.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/sedan_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_sedan_dented.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/sedan_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_sedan_smashed.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/taxi_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_taxi_north.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/taxi_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_taxi_south.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/taxi_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_taxi_west.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/taxi_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_taxi_dented.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/taxi_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_taxi_smashed.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cop_car_vpd_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cop_car_vpd_north.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cop_car_vpd_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cop_car_vpd_south.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cop_car_vpd_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cop_car_vpd_west.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cop_car_vpd_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cop_car_vpd_dented.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cop_car_vpd_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cop_car_vpd_smashed.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/piggy_patrol_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_piggy_patrol_north.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/piggy_patrol_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_piggy_patrol_south.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/piggy_patrol_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_piggy_patrol_west.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/piggy_patrol_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_piggy_patrol_dented.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/piggy_patrol_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_piggy_patrol_smashed.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cps_van_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cps_van_north.png",
+  "w": 56,
+  "h": 160,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cps_van_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cps_van_south.png",
+  "w": 56,
+  "h": 160,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cps_van_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cps_van_west.png",
+  "w": 160,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cps_van_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cps_van_dented.png",
+  "w": 160,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cps_van_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cps_van_smashed.png",
+  "w": 160,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/ambulance_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_ambulance_north.png",
+  "w": 56,
+  "h": 170,
+  "part": 2
+ },
+ {
+  "name": "vehicle/ambulance_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_ambulance_south.png",
+  "w": 56,
+  "h": 170,
+  "part": 2
+ },
+ {
+  "name": "vehicle/ambulance_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_ambulance_west.png",
+  "w": 170,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/ambulance_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_ambulance_dented.png",
+  "w": 170,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/ambulance_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_ambulance_smashed.png",
+  "w": 170,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/fire_truck_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_fire_truck_north.png",
+  "w": 56,
+  "h": 180,
+  "part": 2
+ },
+ {
+  "name": "vehicle/fire_truck_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_fire_truck_south.png",
+  "w": 56,
+  "h": 180,
+  "part": 2
+ },
+ {
+  "name": "vehicle/fire_truck_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_fire_truck_west.png",
+  "w": 180,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/fire_truck_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_fire_truck_dented.png",
+  "w": 180,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/fire_truck_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_fire_truck_smashed.png",
+  "w": 180,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/garbage_truck_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_garbage_truck_north.png",
+  "w": 56,
+  "h": 175,
+  "part": 2
+ },
+ {
+  "name": "vehicle/garbage_truck_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_garbage_truck_south.png",
+  "w": 56,
+  "h": 175,
+  "part": 2
+ },
+ {
+  "name": "vehicle/garbage_truck_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_garbage_truck_west.png",
+  "w": 175,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/garbage_truck_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_garbage_truck_dented.png",
+  "w": 175,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/garbage_truck_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_garbage_truck_smashed.png",
+  "w": 175,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/engineering_truck_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_engineering_truck_north.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/engineering_truck_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_engineering_truck_south.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/engineering_truck_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_engineering_truck_west.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/engineering_truck_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_engineering_truck_dented.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/engineering_truck_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_engineering_truck_smashed.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/street_sweeper_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_street_sweeper_north.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/street_sweeper_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_street_sweeper_south.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/street_sweeper_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_street_sweeper_west.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/street_sweeper_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_street_sweeper_dented.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/street_sweeper_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_street_sweeper_smashed.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_day_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_day_north.png",
+  "w": 96,
+  "h": 220,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_day_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_day_south.png",
+  "w": 96,
+  "h": 220,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_day_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_day_west.png",
+  "w": 220,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_day_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_day_dented.png",
+  "w": 220,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_day_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_day_smashed.png",
+  "w": 220,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_night_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_night_north.png",
+  "w": 96,
+  "h": 220,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_night_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_night_south.png",
+  "w": 96,
+  "h": 220,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_night_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_night_west.png",
+  "w": 220,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_night_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_night_dented.png",
+  "w": 220,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_night_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_night_smashed.png",
+  "w": 220,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "vehicle/skytrain_car_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_skytrain_car_north.png",
+  "w": 64,
+  "h": 200,
+  "part": 2
+ },
+ {
+  "name": "vehicle/skytrain_car_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_skytrain_car_south.png",
+  "w": 64,
+  "h": 200,
+  "part": 2
+ },
+ {
+  "name": "vehicle/skytrain_car_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_skytrain_car_west.png",
+  "w": 200,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "vehicle/skytrain_car_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_skytrain_car_dented.png",
+  "w": 200,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "vehicle/skytrain_car_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_skytrain_car_smashed.png",
+  "w": 200,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "vehicle/delivery_van_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_delivery_van_north.png",
+  "w": 56,
+  "h": 160,
+  "part": 2
+ },
+ {
+  "name": "vehicle/delivery_van_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_delivery_van_south.png",
+  "w": 56,
+  "h": 160,
+  "part": 2
+ },
+ {
+  "name": "vehicle/delivery_van_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_delivery_van_west.png",
+  "w": 160,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/delivery_van_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_delivery_van_dented.png",
+  "w": 160,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/delivery_van_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_delivery_van_smashed.png",
+  "w": 160,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/pickup_truck_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_pickup_truck_north.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/pickup_truck_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_pickup_truck_south.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/pickup_truck_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_pickup_truck_west.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/pickup_truck_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_pickup_truck_dented.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/pickup_truck_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_pickup_truck_smashed.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/tow_truck_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_tow_truck_north.png",
+  "w": 56,
+  "h": 165,
+  "part": 2
+ },
+ {
+  "name": "vehicle/tow_truck_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_tow_truck_south.png",
+  "w": 56,
+  "h": 165,
+  "part": 2
+ },
+ {
+  "name": "vehicle/tow_truck_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_tow_truck_west.png",
+  "w": 165,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/tow_truck_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_tow_truck_dented.png",
+  "w": 165,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/tow_truck_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_tow_truck_smashed.png",
+  "w": 165,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/moving_truck_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_moving_truck_north.png",
+  "w": 56,
+  "h": 185,
+  "part": 2
+ },
+ {
+  "name": "vehicle/moving_truck_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_moving_truck_south.png",
+  "w": 56,
+  "h": 185,
+  "part": 2
+ },
+ {
+  "name": "vehicle/moving_truck_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_moving_truck_west.png",
+  "w": 185,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/moving_truck_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_moving_truck_dented.png",
+  "w": 185,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/moving_truck_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_moving_truck_smashed.png",
+  "w": 185,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/food_truck_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_food_truck_north.png",
+  "w": 56,
+  "h": 175,
+  "part": 2
+ },
+ {
+  "name": "vehicle/food_truck_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_food_truck_south.png",
+  "w": 56,
+  "h": 175,
+  "part": 2
+ },
+ {
+  "name": "vehicle/food_truck_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_food_truck_west.png",
+  "w": 175,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/food_truck_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_food_truck_dented.png",
+  "w": 175,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/food_truck_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_food_truck_smashed.png",
+  "w": 175,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cybertruck_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cybertruck_north.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cybertruck_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cybertruck_south.png",
+  "w": 56,
+  "h": 150,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cybertruck_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cybertruck_west.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cybertruck_dented",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cybertruck_dented.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cybertruck_smashed",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cybertruck_smashed.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_16",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_16.png",
+  "w": 220,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_20",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_20.png",
+  "w": 220,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "vehicle/bus_r5",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_bus_r5.png",
+  "w": 220,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "vehicle/cop_car_vpd_lights_off",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_cop_car_vpd_lights_off.png",
+  "w": 150,
+  "h": 56,
+  "part": 2
+ },
+ {
+  "name": "vehicle/skytrain_car_b",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/vehicle_skytrain_car_b.png",
+  "w": 200,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/bmx_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_bmx_north.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/bmx_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_bmx_south.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/bmx_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_bmx_west.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/bicycle_city_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_bicycle_city_north.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/bicycle_city_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_bicycle_city_south.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/bicycle_city_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_bicycle_city_west.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/vendor_bike_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_vendor_bike_north.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/vendor_bike_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_vendor_bike_south.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/vendor_bike_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_vendor_bike_west.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/trike_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_trike_north.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/trike_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_trike_south.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/trike_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_trike_west.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/wheelchair_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_wheelchair_north.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/wheelchair_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_wheelchair_south.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/wheelchair_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_wheelchair_west.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/mobility_scooter_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_mobility_scooter_north.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/mobility_scooter_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_mobility_scooter_south.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/mobility_scooter_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_mobility_scooter_west.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/skateboard_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_skateboard_north.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/skateboard_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_skateboard_south.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/skateboard_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_skateboard_west.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/shopping_cart_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_shopping_cart_north.png",
+  "w": 68,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/shopping_cart_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_shopping_cart_south.png",
+  "w": 68,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/shopping_cart_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_shopping_cart_west.png",
+  "w": 64,
+  "h": 68,
+  "part": 2
+ },
+ {
+  "name": "ride/stroller_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_stroller_north.png",
+  "w": 60,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/stroller_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_stroller_south.png",
+  "w": 60,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/stroller_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_stroller_west.png",
+  "w": 64,
+  "h": 60,
+  "part": 2
+ },
+ {
+  "name": "ride/dolly_north",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_dolly_north.png",
+  "w": 60,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/dolly_south",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_dolly_south.png",
+  "w": 60,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "ride/dolly_west",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_dolly_west.png",
+  "w": 64,
+  "h": 60,
+  "part": 2
+ },
+ {
+  "name": "ride/bmx_mounted",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_bmx_mounted.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "ride/bicycle_city_mounted",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_bicycle_city_mounted.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "ride/vendor_bike_mounted",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_vendor_bike_mounted.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "ride/trike_mounted",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_trike_mounted.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "ride/wheelchair_mounted",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_wheelchair_mounted.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "ride/mobility_scooter_mounted",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_mobility_scooter_mounted.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "ride/skateboard_mounted",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/ride_skateboard_mounted.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ }
+]

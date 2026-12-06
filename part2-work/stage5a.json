@@ -1,0 +1,247 @@
+[
+ {
+  "name": "roof/roof_surface",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/roof_roof_surface.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "roof/roof_ac_unit",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/roof_roof_ac_unit.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "roof/roof_vent",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/roof_roof_vent.png",
+  "w": 48,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "roof/roof_water_tower",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/roof_roof_water_tower.png",
+  "w": 68,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "roof/roof_access_hut",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/roof_roof_access_hut.png",
+  "w": 64,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "roof/roof_antenna",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/roof_roof_antenna.png",
+  "w": 48,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "pigpen/pigpen_fence",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/pigpen_pigpen_fence.png",
+  "w": 128,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "pigpen/pigpen_mud",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/pigpen_pigpen_mud.png",
+  "w": 68,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "pigpen/pigpen_trough",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/pigpen_pigpen_trough.png",
+  "w": 64,
+  "h": 32,
+  "part": 2
+ },
+ {
+  "name": "pigpen/pigpen_sign",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/pigpen_pigpen_sign.png",
+  "w": 96,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "building/pigpen_station",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_pigpen_station.png",
+  "w": 100,
+  "h": 60,
+  "part": 2
+ },
+ {
+  "name": "pigpen/pigpen_yard",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/pigpen_pigpen_yard.png",
+  "w": 132,
+  "h": 100,
+  "part": 2
+ },
+ {
+  "name": "building/house_a",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_house_a.png",
+  "w": 160,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "building/house_b",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_house_b.png",
+  "w": 160,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "building/house_c_porch",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_house_c_porch.png",
+  "w": 160,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "building/window_lit_warm",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_window_lit_warm.png",
+  "w": 32,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "building/window_lit_cool",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_window_lit_cool.png",
+  "w": 32,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "building/window_lit_neon",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_window_lit_neon.png",
+  "w": 32,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "sign/sign_hotel",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/sign_sign_hotel.png",
+  "w": 92,
+  "h": 36,
+  "part": 2
+ },
+ {
+  "name": "sign/sign_bar",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/sign_sign_bar.png",
+  "w": 60,
+  "h": 36,
+  "part": 2
+ },
+ {
+  "name": "sign/sign_open",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/sign_sign_open.png",
+  "w": 76,
+  "h": 36,
+  "part": 2
+ },
+ {
+  "name": "sign/sign_cafe",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/sign_sign_cafe.png",
+  "w": 76,
+  "h": 36,
+  "part": 2
+ },
+ {
+  "name": "sign/sign_pawn_star",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/sign_sign_pawn_star.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "sign/sign_pharmacy_cross",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/sign_sign_pharmacy_cross.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "sign/sign_cafe_cup",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/sign_sign_cafe_cup.png",
+  "w": 64,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "landmark/millennium_gate",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/landmark_millennium_gate.png",
+  "w": 256,
+  "h": 128,
+  "part": 2
+ },
+ {
+  "name": "landmark/millennium_gate_overhead",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/landmark_millennium_gate_overhead.png",
+  "w": 256,
+  "h": 48,
+  "part": 2
+ },
+ {
+  "name": "landmark/port_crane_ground",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/landmark_port_crane_ground.png",
+  "w": 192,
+  "h": 160,
+  "part": 2
+ },
+ {
+  "name": "landmark/port_crane_overhead",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/landmark_port_crane_overhead.png",
+  "w": 192,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "building/station_entrance",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_station_entrance.png",
+  "w": 128,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "building/station_platform",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_station_platform.png",
+  "w": 192,
+  "h": 64,
+  "part": 2
+ },
+ {
+  "name": "building/station_pillar",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/building_station_pillar.png",
+  "w": 48,
+  "h": 120,
+  "part": 2
+ },
+ {
+  "name": "prop/streetlight_neon",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_streetlight_neon.png",
+  "w": 96,
+  "h": 224,
+  "part": 2
+ },
+ {
+  "name": "prop/bus_shelter",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_bus_shelter.png",
+  "w": 128,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "prop/bus_sign",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/prop_bus_sign.png",
+  "w": 32,
+  "h": 96,
+  "part": 2
+ }
+]

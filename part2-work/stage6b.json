@@ -1,0 +1,16 @@
+[
+ {
+  "name": "graffiti/piece_pigeon_eye",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/graffiti_piece_pigeon_eye.png",
+  "w": 160,
+  "h": 96,
+  "part": 2
+ },
+ {
+  "name": "people/grandma_seated",
+  "file": "/home/hatch/workspace/skidz-art-gen/png/people_grandma_seated.png",
+  "w": 64,
+  "h": 96,
+  "part": 2
+ }
+]
